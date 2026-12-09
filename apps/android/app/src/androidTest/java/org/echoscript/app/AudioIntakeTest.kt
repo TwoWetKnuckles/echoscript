@@ -38,7 +38,7 @@ class AudioIntakeTest {
         assertEquals(uri, selectedAudioUri(Intent().setData(uri).apply { clipData = clip }))
         assertEquals(uri, selectedAudioUri(Intent().setData(uri).putExtra(Intent.EXTRA_STREAM, uri).apply { clipData = clip }))
         assertEquals(uri, selectedAudioUri(Intent().putExtra(Intent.EXTRA_STREAM, arrayOf(uri))))
-        assertEquals(uri, selectedAudioUri(Intent().putExtra(Intent.EXTRA_STREAM, listOf(uri))))
+        assertEquals(uri, selectedAudioUri(Intent().putParcelableArrayListExtra(Intent.EXTRA_STREAM, arrayListOf(uri))))
         assertThrows(IllegalArgumentException::class.java) {
             selectedAudioUri(Intent().setData(Uri.parse("content://synthetic.test/document/other")).apply { clipData = clip })
         }
