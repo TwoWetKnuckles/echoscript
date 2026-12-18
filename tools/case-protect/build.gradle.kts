@@ -7,7 +7,7 @@ dependencies {
     implementation(project(":case-security"))
     implementation("com.google.crypto.tink:tink:1.24.0")
     implementation("io.github.erdtman:java-json-canonicalization:1.1")
-    implementation("org.json:json:20260814")
+    implementation("org.json:json:20261213")
 }
 val runtimeInventory = tasks.register("runtimeInventory") {
     val destination = layout.buildDirectory.file("reports/runtime-components.tsv")
