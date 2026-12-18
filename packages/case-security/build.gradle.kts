@@ -5,9 +5,9 @@ dependencies {
     // Keeping these compile-only avoids duplicate crypto classes in the APK.
     compileOnly("com.google.crypto.tink:tink:1.24.0")
     compileOnly("io.github.erdtman:java-json-canonicalization:1.1")
-    compileOnly("org.json:json:20260814")
+    compileOnly("org.json:json:20261213")
     testImplementation("com.google.crypto.tink:tink:1.24.0")
     testImplementation("io.github.erdtman:java-json-canonicalization:1.1")
-    testImplementation("org.json:json:20260814")
+    testImplementation("org.json:json:20261213")
     testImplementation("junit:junit:4.13.2")
 }
